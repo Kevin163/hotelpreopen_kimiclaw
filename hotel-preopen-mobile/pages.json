@@ -1,0 +1,96 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "src/pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "src/pages/dashboard/index",
+      "style": {
+        "navigationBarTitleText": "工作台",
+        "navigationBarBackgroundColor": "#2979ff",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "src/pages/inspection/index",
+      "style": {
+        "navigationBarTitleText": "巡检任务",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "src/pages/inspection/detail",
+      "style": {
+        "navigationBarTitleText": "巡检详情"
+      }
+    },
+    {
+      "path": "src/pages/task/index",
+      "style": {
+        "navigationBarTitleText": "任务列表",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "src/pages/task/detail",
+      "style": {
+        "navigationBarTitleText": "任务详情"
+      }
+    },
+    {
+      "path": "src/pages/material/index",
+      "style": {
+        "navigationBarTitleText": "物资签收",
+        "enablePullDownRefresh": true
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "酒店筹开系统",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#2979ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "src/pages/dashboard/index",
+        "text": "工作台",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "src/pages/inspection/index",
+        "text": "巡检",
+        "iconPath": "static/tabbar/inspection.png",
+        "selectedIconPath": "static/tabbar/inspection-active.png"
+      },
+      {
+        "pagePath": "src/pages/task/index",
+        "text": "任务",
+        "iconPath": "static/tabbar/task.png",
+        "selectedIconPath": "static/tabbar/task-active.png"
+      },
+      {
+        "pagePath": "src/pages/material/index",
+        "text": "物资",
+        "iconPath": "static/tabbar/material.png",
+        "selectedIconPath": "static/tabbar/material-active.png"
+      }
+    ]
+  }
+}
